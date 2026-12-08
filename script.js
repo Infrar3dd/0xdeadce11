@@ -1,7 +1,7 @@
 'use strict';
 const USER = 'Infrar3dd';
 const TEAM = 'Industri4l-H3ll-Xpl0it3rs';
-const excluded = new Set(['infrar3dd.github.io','infrar3dd']);
+const excluded = new Set(['infrar3dd.github.io','infrar3dd','0xdeadce11']);
 const cacheKey = 'infrar3d-repos-v4';
 const $ = id => document.getElementById(id);
 let repos = [];
